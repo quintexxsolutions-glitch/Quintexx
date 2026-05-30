@@ -1,0 +1,19 @@
+{
+  "name": "quintexx",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.9.3",
+    "bcryptjs": "^2.4.3",
+    "next": "14.2.3",
+    "next-auth": "^4.24.7",
+    "nodemailer": "^8.0.9",
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}
